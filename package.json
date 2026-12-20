@@ -1,0 +1,63 @@
+{
+  "name": "dsh-bullmodel",
+  "version": "0.1.0",
+  "description": "BullModel multi-model provider and live token pricing tools for DeepSeek Harness: route DeepSeek, OpenAI GPT, Claude and Gemini models via one OpenAI-compatible key.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./assets/icon-400.png",
+  "files": [
+    "lib",
+    "locale/*.json",
+    "assets/icon-400.png",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "dsh": ">=0.2.0 <0.4.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0 <5",
+    "@deepseek-ai/dsh-tools": ">=0.2.0 <0.4.0",
+    "@deepseek-ai/schemastery": ">=3.18.0 <4"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/catalog.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "llm-gateway",
+    "openai-compatible",
+    "pricing",
+    "gpt",
+    "claude",
+    "gemini"
+  ],
+  "author": "BullModel <system@bullmodel.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BullModel/dsh-plugin-bullmodel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BullModel/dsh-plugin-bullmodel/issues"
+  },
+  "homepage": "https://www.bullmodel.com/"
+}

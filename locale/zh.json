@@ -1,0 +1,18 @@
+{
+  "title": "BullModel",
+  "description": "BullModel OpenAI 兼容多模型通道与实时价格对比、预算估算工具。",
+  "fields": {
+    "baseURL": {
+      "label": "API 基础地址",
+      "description": "BullModel OpenAI 兼容接口地址（默认 https://api.bullmodel.com/v1）。"
+    },
+    "priceFeedUrl": {
+      "label": "实时价格数据源 URL",
+      "description": "用于 bullmodel_models 与 bullmodel_budget 工具的公开 JSON 价格源。"
+    },
+    "requestTimeoutMs": {
+      "label": "请求超时时间（毫秒）",
+      "description": "拉取实时价格数据失败回退内置快照前的超时阈值。"
+    }
+  }
+}

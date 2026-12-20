@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BullModel">
+  <defs>
+    <linearGradient id="bm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bm-bg)"/>
+  <path d="M27 36c6 0 11 4 15 11l6 7h32l6-7c4-7 9-11 15-11-3 14-10 23-20 28l-6 31H53l-6-31c-10-5-17-14-20-28z" fill="#FFFFFF"/>
+  <circle cx="53" cy="64" r="4" fill="#0F172A"/>
+  <circle cx="75" cy="64" r="4" fill="#0F172A"/>
+</svg>

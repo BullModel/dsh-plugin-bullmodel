@@ -1,0 +1,18 @@
+{
+  "title": "BullModel",
+  "description": "BullModel OpenAI-compatible multi-model provider and live token pricing tools.",
+  "fields": {
+    "baseURL": {
+      "label": "API Base URL",
+      "description": "BullModel OpenAI-compatible endpoint (default https://api.bullmodel.com/v1)."
+    },
+    "priceFeedUrl": {
+      "label": "Live Price Feed URL",
+      "description": "Public JSON pricing feed URL for bullmodel_models and bullmodel_budget."
+    },
+    "requestTimeoutMs": {
+      "label": "Request Timeout (ms)",
+      "description": "Timeout for live pricing catalog fetches before falling back to bundled snapshot."
+    }
+  }
+}
