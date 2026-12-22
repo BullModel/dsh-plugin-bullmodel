@@ -101,7 +101,18 @@ test("Cordis plugin registers bullmodel_models, bullmodel_budget, bullmodel_setu
         return {
           format: "module",
           shortCircuit: true,
-          source: "export function defineTool(spec) { return spec; }",
+          source: `
+            export function defineTool(spec) {
+              if (!spec || typeof spec.name !== "string") throw new Error("missing tool name");
+              if (!spec.parameters || typeof spec.parameters !== "object" || typeof spec.parameters.shape === "object") {
+                throw new Error("defineTool(" + spec.name + ") expects a plain parameter map, not a Schemastery object");
+              }
+              if (!spec.output || typeof spec.output.render !== "function" || !spec.output.schema?.type) {
+                throw new TypeError('tool "' + spec.name + '" must declare output { schema, render, presentationMeta? }');
+              }
+              return spec;
+            }
+          `,
         };
       }
       if (url === "mock:schemastery") {
@@ -112,7 +123,6 @@ test("Cordis plugin registers bullmodel_models, bullmodel_budget, bullmodel_setu
             const chain = () => ({
               string: () => chain(),
               number: () => chain(),
-              enum: () => chain(),
               object: (shape) => ({ ...chain(), shape }),
               min: () => chain(),
               max: () => chain(),
